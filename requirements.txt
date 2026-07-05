@@ -1,0 +1,10 @@
+python-dotenv
+soundfile
+torch==2.9.1+cu130
+torchvision==0.24.1+cu130
+torchaudio==2.9.1+cu130
+qwen-tts
+transformers
+ninja 
+packaging
+flash-attn @ https://huggingface.co/Wildminder/AI-windows-whl/resolve/main/flash_attn-2.8.3%2Bcu130torch2.9.1cxx11abiTRUE-cp312-cp312-win_amd64.whl
